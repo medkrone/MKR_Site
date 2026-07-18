@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-medical",
+      "description": "High-tech surgical equipment in an operating room",
+      "imageUrl": "https://picsum.photos/seed/med1/1200/800",
+      "imageHint": "surgical equipment"
+    },
+    {
+      "id": "endoscope",
+      "description": "Modern endoscopic camera system",
+      "imageUrl": "https://picsum.photos/seed/med2/600/400",
+      "imageHint": "endoscope technology"
+    },
+    {
+      "id": "surgical-tools",
+      "description": "Precision surgical instruments",
+      "imageUrl": "https://picsum.photos/seed/med3/600/400",
+      "imageHint": "surgical tools"
+    },
+    {
+      "id": "rd-lab",
+      "description": "Medical research and development laboratory",
+      "imageUrl": "https://picsum.photos/seed/med4/800/600",
+      "imageHint": "medical laboratory"
+    },
+    {
+      "id": "oem-factory",
+      "description": "Clean room electronics manufacturing",
+      "imageUrl": "https://picsum.photos/seed/med5/800/600",
+      "imageHint": "clean room factory"
+    },
+    {
+      "id": "components",
+      "description": "Small medical device components",
+      "imageUrl": "https://picsum.photos/seed/med6/600/400",
+      "imageHint": "micro components"
+    },
+    {
+      "id": "laparoscope-hd",
+      "description": "High-precision rigid endoscope",
+      "imageUrl": "https://picsum.photos/seed/med-telescope-hd/800/600",
+      "imageHint": "rigid endoscope"
+    }
+  ]
+}
